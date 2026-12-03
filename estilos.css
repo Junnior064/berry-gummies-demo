@@ -1,0 +1,429 @@
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf0;
+    color: #333;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* Encabezado de la marca */
+.encabezado {
+    background-color: #5b087c;
+    color: white;
+    padding: 15px 0;
+}
+
+.encabezado .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Logo */
+.marca {
+    background-color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+}
+
+.marca img {
+    width: 170px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Navegación */
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4db8;
+}
+
+
+
+/* Presentación */
+.inicio {
+    background: linear-gradient(
+        135deg,
+        #fce4ff,
+        #ffe0f3
+    );
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.inicio h2 {
+    font-size: 42px;
+    color: #7b168f;
+    margin-bottom: 20px;
+}
+
+/* Botón principal */
+.boton {
+    display: inline-block;
+    background-color: #ff35a6;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #d90082;
+    transform: scale(1.05);
+}
+
+/* Beneficios */
+.beneficios {
+    background-color: #fffafc;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/* Recompensas */
+.recompensas {
+    background-color: #fff0b3;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/* Títulos */
+.beneficios h2,
+.recompensas h2 {
+    color: #7b168f;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #4a0565;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    .encabezado .contenedor {
+        flex-direction: column;
+        text-align: center;
+        .marca img {
+        width: 140px;
+        height: 70px;
+        }
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio {
+        padding: 70px 15px;
+    }
+
+    .inicio h2 {
+        font-size: 30px;
+    }
+
+    .inicio p {
+        font-size: 16px;
+    }
+}
+
+
+/* Descripción de recompensas */
+.descripcion-recompensas {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    line-height: 1.7;
+}
+
+/* Tarjeta de puntos */
+.tarjeta-puntos {
+    background-color: white;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(91, 8, 124, 0.12);
+}
+
+.tarjeta-puntos h3 {
+    color: #5b087c;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-puntos p {
+    margin-bottom: 25px;
+}
+
+/* Contenedor de los puntos */
+.puntos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Cada punto */
+.punto {
+    width: 85px;
+    height: 85px;
+    background-color: #fce4ff;
+    border: 3px solid #dca3ed;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #5b087c;
+    transition: 0.3s;
+}
+
+.punto span {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.punto small {
+    font-size: 12px;
+}
+
+/* Efecto al pasar el mouse */
+.punto:hover {
+    background-color: #ff35a6;
+    border-color: #ff35a6;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Mensaje de puntos */
+.mensaje-puntos {
+    background-color: #fff0b3;
+    color: #5b087c;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* Reglas del premio */
+.reglas-premio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.regla {
+    background-color: white;
+    padding: 25px 15px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(91, 8, 124, 0.08);
+}
+
+.regla h3 {
+    color: #ff35a6;
+    margin-bottom: 12px;
+}
+
+.regla p {
+    line-height: 1.5;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+
+    .tarjeta-puntos {
+        padding: 25px 15px;
+    }
+
+    .punto {
+        width: 60px;
+        height: 60px;
+    }
+
+    .punto span {
+        font-size: 22px;
+    }
+
+    .punto small {
+        font-size: 10px;
+    }
+
+    .reglas-premio {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Presentación Berry Gummies */
+.producto {
+    background-color: #fffafc;
+    padding: 70px 20px;
+}
+
+.producto-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Imagen del producto */
+.producto-imagen {
+    text-align: center;
+}
+
+.producto-imagen img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 25px;
+}
+
+/* Texto del producto */
+.producto-texto h2 {
+    color: #5b087c;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.producto-texto p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+
+    .producto-contenido {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .producto-texto h2 {
+        font-size: 28px;
+    }
+
+    .producto-imagen img {
+        max-width: 300px;
+    }
+}
+
+
+
+/* Página de registro */
+.registro {
+    background: linear-gradient(135deg, #fce4ff, #ffe0f3);
+    min-height: 75vh;
+    padding: 60px 20px;
+}
+
+/* Tarjeta del formulario */
+.registro-tarjeta {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(91, 8, 124, 0.15);
+}
+
+.registro-tarjeta h1 {
+    color: #5b087c;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.registro-tarjeta p {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Formulario */
+#formRegistro {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formRegistro label {
+    color: #5b087c;
+    font-weight: bold;
+}
+
+#formRegistro input {
+    padding: 13px;
+    border: 2px solid #e5c5ed;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+#formRegistro input:focus {
+    border-color: #ff35a6;
+    box-shadow: 0 0 5px rgba(255, 53, 166, 0.2);
+}
+
+/* Botón del registro */
+#formRegistro .boton {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+/* Mensaje de validación */
+#mensajeRegistro {
+    color: #5b087c;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    .registro-tarjeta {
+        padding: 25px 20px;
+    }
+
+    .registro {
+        padding: 40px 15px;
+    }
+}
